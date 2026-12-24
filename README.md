@@ -12,7 +12,7 @@ Komentár obsahuje **46 jednotiek** (§ 1 – § 39 vrátane § 14a, § 34a a §
 - **Komentár k splnomocňujúcemu zákonu:** [Komentar-SK-LIE-362-2011](https://github.com/LexaurinTheDog/Komentar-SK-LIE-362-2011) (zákon č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov)
 - **Účinnosť:** 15. mája 2012 (§ 39)
 - **Zrušený predpis:** vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 198/2001 Z. z., ktorou sa ustanovujú požiadavky na správnu lekárenskú prax (§ 38)
-- **Zmeny podľa Slov-Lexu:** vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 419/2025 Z. z. (časové verzie účinné od 1. 1. 2026 a od 1. 7. 2026)
+- **Zmeny podľa Slov-Lexu:** predpis č. 419/2025 Z. z. (časové verzie účinné od 1. 1. 2026 a od 1. 7. 2026)
 - **Konsolidované znenie účinné od:** 1. 7. 2026 (verzia 20260701; podľa Slov-Lexu účinná aj ku dňu stiahnutia 24. 12. 2026)
 - **Zdroj znenia:** [Slov-Lex – verzia 20260701](https://static.slov-lex.sk/static/SK/ZZ/2012/129/20260701.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2012/129/ZZ_2012_129_20260701.pdf)
 - **Budúce znenia:** Slov-Lex ku dňu stiahnutia neeviduje žiadne budúce znenie.

@@ -240,4 +240,4 @@ Ustanovenie nemá prechodné pravidlá; vyhláška nerieši, ako sa posudzujú z
 
 > Táto vyhláška nadobúda účinnosť 15. mája 2012.
 
-Paragraf 39 určuje účinnosť vyhlášky na 15. mája 2012. Neskoršie zmeny vyhlášky nadobúdali účinnosť podľa novelizujúcich predpisov; Slov-Lex eviduje zmeny vyhláškou č. 419/2025 Z. z. s účinnosťou od 1. 1. 2026 a od 1. 7. 2026.
+Paragraf 39 určuje účinnosť vyhlášky na 15. mája 2012. Neskoršie zmeny vyhlášky nadobúdali účinnosť podľa novelizujúcich predpisov; Slov-Lex eviduje zmeny predpisom č. 419/2025 Z. z. s účinnosťou od 1. 1. 2026 a od 1. 7. 2026.

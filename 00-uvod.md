@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vykladá vyhlášku č. 129/2012 Z. z. v znení **účinnom od 1. 7. 2026** (verzia Slov-Lexu 20260701), ktoré bolo podľa portálu Slov-Lex účinné aj ku dňu stiahnutia textu (24. 12. 2026). Portál v histórii predpisu eviduje okrem vyhláseného znenia pôvodné znenie účinné od 15. 5. 2012 do 31. 12. 2025 a dve časové verzie založené vyhláškou Ministerstva zdravotníctva Slovenskej republiky č. 419/2025 Z. z. (účinné od 1. 1. 2026 a od 1. 7. 2026). Budúce znenie ku dňu stiahnutia neeviduje.
+Komentár vykladá vyhlášku č. 129/2012 Z. z. v znení **účinnom od 1. 7. 2026** (verzia Slov-Lexu 20260701), ktoré bolo podľa portálu Slov-Lex účinné aj ku dňu stiahnutia textu (24. 12. 2026). Portál v histórii predpisu eviduje okrem vyhláseného znenia pôvodné znenie účinné od 15. 5. 2012 do 31. 12. 2025 a dve časové verzie založené predpisom č. 419/2025 Z. z. (účinné od 1. 1. 2026 a od 1. 7. 2026). Budúce znenie ku dňu stiahnutia neeviduje.
 
 Zdroj: [Slov-Lex – verzia 20260701](https://static.slov-lex.sk/static/SK/ZZ/2012/129/20260701.html), [PDF verzia](https://static.slov-lex.sk/static/pdf/SK/ZZ/2012/129/ZZ_2012_129_20260701.pdf).
 
@@ -16,7 +16,7 @@ Komentár obsahuje 46 jednotiek v štyroch kapitolách. Pri každej jednotke je 
 - **Vydaná:** 21. marca 2012
 - **Účinnosť:** 15. mája 2012 (§ 39)
 - **Zrušený predpis:** vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 198/2001 Z. z., ktorou sa ustanovujú požiadavky na správnu lekárenskú prax (§ 38)
-- **Zmeny:** vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 419/2025 Z. z.
+- **Zmeny:** predpis č. 419/2025 Z. z. (podľa histórie predpisu na Slov-Lexe)
 - **Konsolidované znenie účinné od:** 1. 7. 2026
 
 ## Splnomocnenie a vzťah k zákonu
